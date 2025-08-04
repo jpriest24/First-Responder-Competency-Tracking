@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>First Responder Competency Tracker</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" />
+    <script defer src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script defer src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script defer src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  </head>
+  <body>
+    <div id="root" class="p-4"></div>
+
+    <script type="text/babel">
+      // Paste the JavaScript part of the app here (React component using hooks, login, tabs, etc.)
+      // Due to length limits, it’s better to modularize this in a framework or split code
+
+      const App = () => {
+        return (
+          <div className="text-xl font-bold text-center">Please use a React environment (e.g. Vite, Next.js) to run this full app.</div>
+        );
+      };
+
+      ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+    </script>
+  </body>
+</html>
